@@ -5,49 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bluebird Group - Solusi Semua Perjalanan</title>
   <meta name="description" content="Bluebird Group menyediakan taksi, transportasi online, travel, hingga bus pariwisata.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="font-sans text-slate-800 bg-white antialiased">
+<body class="bg-white font-[family-name:Montserrat,sans-serif] text-[#333] antialiased">
 
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded focus-visible:ring-2 focus-visible:ring-[#0a4da2]">Lewati ke konten utama</a>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Lewati ke konten utama</a>
 
   <!-- HEADER -->
   <header class="sticky top-0 z-40 bg-[#2a59a8] shadow-md">
-  <div class="mx-auto flex h-16 max-w-[1400px] items-center justify-between px-4 md:h-20 lg:px-8">
-    <a href="#home" class="rounded focus-visible:ring-2 focus-visible:ring-white">
-   <img src="images/logo-bluebird-group.svg" alt="Logo Bluebird Group" class="h-9 w-auto md:h-11">
-    </a>
+    <div class="mx-auto flex h-16 max-w-[1400px] items-center justify-between px-4 md:h-20 lg:px-8">
+      <a href="#home" class="rounded focus-visible:ring-2 focus-visible:ring-white">
+        <img src="images/logo-bluebird-group.svg" alt="Logo Bluebird Group" class="h-9 w-auto md:h-11">
+      </a>
 
-    <button id="menu-btn" type="button" aria-controls="menu" aria-expanded="false"
-      class="rounded p-2 text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white lg:hidden">
-      <span class="sr-only">Buka menu</span>
-      <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-    </button>
+      <button id="menu-btn" type="button" aria-controls="menu" aria-expanded="false"
+        class="rounded p-2 text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white lg:hidden">
+        <span class="sr-only">Buka menu</span>
+        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
 
-    <nav id="menu" aria-label="Navigasi utama"
-      class="absolute left-0 top-full hidden w-full border-t border-white/20 bg-[#2a59a8] px-4 py-3 shadow-md lg:static lg:block lg:w-auto lg:border-0 lg:p-0 lg:shadow-none">
-      <ul class="flex flex-col text-base font-semibold text-white lg:flex-row lg:items-center lg:gap-2">
-        <li><a href="#home" class="block rounded-full bg-[#0b6fc0] px-5 py-2.5 focus-visible:ring-2 focus-visible:ring-white">Home</a></li>
-        <li><a href="#products" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Products</a></li>
-        <li><a href="#promo" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Promo</a></li>
-        <li><a href="#news" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">News</a></li>
-        <li><a href="#explore" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Explore</a></li>
-        <li><a href="#contact" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Contact Us</a></li>
-        <li class="px-5 py-2.5 text-sm"><a href="?lang=en" class="hover:underline focus-visible:ring-2 focus-visible:ring-white">EN</a> <span aria-hidden="true">|</span> <a href="?lang=id" class="text-sky-200 hover:underline focus-visible:ring-2 focus-visible:ring-white">ID</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+      <nav id="menu" aria-label="Navigasi utama"
+        class="absolute left-0 top-full hidden w-full border-t border-white/20 bg-[#2a59a8] px-4 py-3 shadow-md lg:static lg:block lg:w-auto lg:border-0 lg:p-0 lg:shadow-none">
+        <ul class="flex flex-col text-base font-semibold text-white lg:flex-row lg:items-center lg:gap-2">
+          <li><a href="#home" class="block rounded-full bg-[#0b6fc0] px-5 py-2.5 focus-visible:ring-2 focus-visible:ring-white">Home</a></li>
+          <li><a href="#products" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Products</a></li>
+          <li><a href="#promo" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Promo</a></li>
+          <li><a href="#news" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">News</a></li>
+          <li><a href="#explore" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Explore</a></li>
+          <li><a href="#contact" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Contact Us</a></li>
+          <li class="px-5 py-2.5 text-sm"><a href="?lang=en" class="hover:underline focus-visible:ring-2 focus-visible:ring-white">EN</a> <span aria-hidden="true">|</span> <a href="?lang=id" class="text-sky-200 hover:underline focus-visible:ring-2 focus-visible:ring-white">ID</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
   <main id="main">
 
-    <!-- ================= HERO: BANNER SLIDER ================= -->
+    <!-- HERO: BANNER SLIDER -->
     <section id="home" aria-roledescription="carousel" aria-label="Banner utama" class="relative bg-slate-100">
       <h1 class="sr-only">Bluebird Group - Solusi Semua Perjalanan</h1>
 
       <div class="overflow-hidden">
         <div id="slides" class="flex transition-transform duration-500 ease-out">
-         <img src="images/banner-1.jpg" alt="Banner layanan taksi Bluebird" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[16/6]">
-          <img src="images/banner-2.jpg" alt="Banner promo taksi Bluebird" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[16/6]">
+          <img src="images/banner-1.jpg" alt="Penumpang taksi Bluebird dengan tulisan Pulang Kantor Lanjut Konser" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[21/9]">
+          <img src="images/banner-2.jpg" alt="Banner promo taksi Bluebird" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[21/9]">
+          <img src="images/banner-3.svg" alt="Banner layanan Bluebird Kirim" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[21/9]">
         </div>
       </div>
 
@@ -60,13 +65,12 @@
         <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
       </button>
 
-      <div id="dots" class="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2">
-        <button type="button" aria-label="Banner 1" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white"></button>
-        <button type="button" aria-label="Banner 2" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white"></button>
-        <button type="button" aria-label="Banner 3" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white"></button>
+      <div id="dots" class="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2 lg:bottom-auto lg:left-auto lg:right-4 lg:top-1/2 lg:-translate-x-0 lg:-translate-y-1/2 lg:flex-col lg:gap-3">
+        <button type="button" aria-label="Banner 1" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white lg:h-3 lg:w-3"></button>
+        <button type="button" aria-label="Banner 2" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white lg:h-3 lg:w-3"></button>
+        <button type="button" aria-label="Banner 3" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white lg:h-3 lg:w-3"></button>
       </div>
     </section>
-
 
     <!-- LAYANAN -->
     <section id="products" aria-labelledby="products-title" class="bg-white py-6 md:py-8">
@@ -99,11 +103,12 @@
         </button>
       </div>
     </section>
-<!-- MYBLUEBIRD -->
+
+    <!-- MYBLUEBIRD -->
     <section id="app" class="bg-slate-50 py-12 md:py-16">
       <div class="mx-auto grid max-w-[1280px] items-center gap-8 px-4 md:grid-cols-2 lg:px-8">
         <div class="text-center md:text-left">
-          <img src="images/ic_logo-mybluebird-blue.png" alt="Logo MyBluebird" class="mx-auto h-10 w-auto md:mx-0 md:h-12">
+<p class="text-2xl font-bold text-[#0f5aa6] md:text-3xl">My<span class="text-[#42a5f5]">Bluebird</span></p>
           <h2 class="mt-4 text-2xl font-bold leading-snug text-[#0f5aa6] md:text-3xl">Layanan Serba Ada untuk Kebutuhan Mobilitas Anda</h2>
           <a href="https://link.mybb.id/VrFE/pcudgaqa" class="mt-6 inline-block rounded-full bg-[#0f5aa6] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#0b4a8a] focus-visible:ring-4 focus-visible:ring-sky-300">Jelajahi Sekarang</a>
           <ul class="mt-6 flex flex-wrap justify-center gap-3 text-sm font-semibold md:justify-start">
@@ -115,7 +120,8 @@
         <img src="images/app.jpg" alt="Pengguna aplikasi MyBluebird" class="h-64 w-full rounded-2xl object-cover shadow-md md:h-80">
       </div>
     </section>
-<!-- PROMO -->
+
+    <!-- PROMO -->
     <section id="promo" class="py-12 md:py-16">
       <div class="mx-auto max-w-[1280px] px-4 lg:px-8">
         <div class="flex items-end justify-between">
@@ -138,7 +144,8 @@
         </div>
       </div>
     </section>
-<!-- BERITA & BLOG -->
+
+    <!-- BERITA & BLOG -->
     <section id="news" class="bg-slate-50 py-12 md:py-16">
       <div class="mx-auto grid max-w-[1280px] gap-12 px-4 lg:grid-cols-2 lg:px-8">
         <div>
@@ -161,3 +168,113 @@
       </div>
     </section>
 
+    <!-- JELAJAHI -->
+    <section id="explore" class="py-12 md:py-16">
+      <div class="mx-auto max-w-[1280px] px-4 lg:px-8">
+        <h2 class="text-2xl font-bold text-[#0f5aa6] md:text-3xl">Jelajahi Minat Anda</h2>
+        <div class="mt-8 grid gap-8 md:grid-cols-2">
+          <div>
+            <h3 class="mb-3 text-lg font-bold">Goldenbird</h3>
+            <ul class="flex flex-wrap gap-2 text-sm">
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-bandung" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Bandung</a></li>
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-bali" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Bali</a></li>
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-yogyakarta/" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Yogyakarta</a></li>
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-surabaya/" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Surabaya</a></li>
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-lombok" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Lombok</a></li>
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-jakarta" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Jakarta</a></li>
+              <li><a href="https://www.bluebirdgroup.com/goldenbird-medan" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Medan</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-3 text-lg font-bold">Bigbird</h3>
+            <ul class="flex flex-wrap gap-2 text-sm">
+              <li><a href="https://www.bluebirdgroup.com/bigbird-bali" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Bali</a></li>
+              <li><a href="https://www.bluebirdgroup.com/bigbird-yogyakarta" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Yogyakarta</a></li>
+              <li><a href="https://www.bluebirdgroup.com/bigbird-bandung" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Bandung</a></li>
+              <li><a href="https://www.bluebirdgroup.com/bigbird-jakarta" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Jakarta</a></li>
+              <li><a href="https://www.bluebirdgroup.com/bigbird-bogor" class="block rounded-full border border-slate-200 bg-white px-4 py-1.5 hover:bg-[#0f5aa6] hover:text-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6]">Bogor</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-[#2a59a8] text-white">
+    <div class="mx-auto grid max-w-[1280px] gap-10 px-4 py-12 md:grid-cols-3 lg:px-8">
+      <div>
+        <img src="images/logo-bluebird-group.svg" alt="Logo Bluebird Group" class="h-10 w-auto">
+        <h2 class="mt-5 text-base font-bold">Bluebird Main Office</h2>
+        <p class="mt-2 text-sm text-sky-100">Jl. Mampang Prapatan Raya No. 60, Jakarta 12790</p>
+        <h3 class="mt-6 text-base font-bold">Hubungi Kami</h3>
+        <ul class="mt-2 flex flex-wrap gap-4 text-sm text-sky-100">
+          <li><a href="https://www.facebook.com/bluebirdgroup.official/" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Facebook</a></li>
+          <li><a href="https://www.instagram.com/bluebirdgroup/" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Instagram</a></li>
+          <li><a href="https://www.youtube.com/channel/UCTPkFzZriXVoZZgOalscUDQ" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">YouTube</a></li>
+          <li><a href="https://www.linkedin.com/company/bluebirdgroup/" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-base font-bold">Perusahaan</h2>
+        <ul class="mt-3 space-y-2 text-sm text-sky-100">
+          <li><a href="https://www.bluebirdgroup.com/career" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Karier</a></li>
+          <li><a href="#news" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Berita</a></li>
+          <li><a href="https://www.bluebirdgroup.com/term-conditions" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Syarat &amp; Ketentuan</a></li>
+          <li><a href="https://www.bluebirdgroup.com/privacy" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-base font-bold">Produk</h2>
+        <ul class="mt-3 space-y-2 text-sm text-sky-100">
+          <li><a href="#products" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Taxi Service</a></li>
+          <li><a href="#products" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Car Rental</a></li>
+          <li><a href="#products" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Charter Bus</a></li>
+          <li><a href="#products" class="hover:text-white hover:underline focus-visible:ring-2 focus-visible:ring-white">Bluebird Kirim</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="border-t border-white/20 py-4 text-center text-xs text-sky-100">&copy; 2026 Bluebird Group. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Menu HP
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open);
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      if (window.innerWidth < 1024) {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }));
+
+    // Slider banner
+    const slides = document.getElementById('slides');
+    const dots = document.querySelectorAll('#dots button');
+    const total = dots.length;
+    let current = 0;
+    function show(i) {
+      current = (i + total) % total;
+      slides.style.transform = 'translateX(-' + current * 100 + '%)';
+      dots.forEach((d, n) => {
+        d.classList.toggle('bg-white', n === current);
+        d.classList.toggle('bg-white/60', n !== current);
+        d.setAttribute('aria-current', n === current ? 'true' : 'false');
+      });
+    }
+    document.getElementById('prev').addEventListener('click', () => show(current - 1));
+    document.getElementById('next').addEventListener('click', () => show(current + 1));
+    dots.forEach((d, n) => d.addEventListener('click', () => show(n)));
+    show(0);
+
+    // Panah baris layanan
+    const row = document.getElementById('svc-row');
+    document.getElementById('svc-prev').addEventListener('click', () => row.scrollBy({ left: -300 }));
+    document.getElementById('svc-next').addEventListener('click', () => row.scrollBy({ left: 300 }));
+  </script>
+</body>
+</html>
