@@ -1,112 +1,116 @@
 ASSIGNMENT 16 - RECREATE APPROVED FINAL PROJECT WEBSITE USING TAILWIND CSS
 
-1. IDENTITAS
-Nama            : Ida Rotua Br Manullang
-Student ID/NIM  : 2581012
+1. STUDENT INFORMATION
+Name            : Ida Rotua Br Manullang
+Student ID      : 2581012
 
-2. LINK
+2. LINKS
 Domain          : https://rotua.my.id/
 GitHub repo     : https://github.com/IdaRotua/rotua.my.id
 
-3. WEBSITE FINAL PROJECT YANG DISETUJUI
-Nama            : Bluebird Group
+3. APPROVED FINAL PROJECT WEBSITE
+Name            : Bluebird Group
 URL             : https://www.bluebirdgroup.com/
 
-4. RINGKASAN HALAMAN
-Halaman utama dibuat di index.html (root repository) memakai HTML dan Tailwind CSS
-(Play CDN). Struktur halaman: header dengan logo dan navigasi, hero berupa banner
-slider (3 slide), baris ikon layanan yang bisa digeser, section MyBluebird, Promo,
-Berita & Blog, Jelajahi (Goldenbird dan Bigbird), dan footer.
+4. PAGE SUMMARY
+The main page is built in index.html (root of the repository) using HTML and
+Tailwind CSS (Play CDN). Page structure: header with logo and navigation, a hero
+section made of a banner slider (3 slides), a scrollable row of service icons,
+a MyBluebird section, Promo, News & Blog, Explore (Goldenbird and Bigbird), and
+a footer.
 
-Semua styling memakai class utility Tailwind. Tidak ada file CSS terpisah dan tidak
-ada blok <style>. Ada satu blok <script> (JavaScript) untuk: membuka/menutup menu HP,
-slider banner (tombol prev/next dan titik), dan tombol panah baris layanan.
-Font Montserrat dimuat lewat tag <link> Google Fonts di <head> (bukan file CSS
-buatan sendiri, bukan framework CSS).
+All styling uses Tailwind utility classes. There is no separate CSS file and no
+<style> block. There is one <script> block (JavaScript) for: opening/closing the
+mobile menu, the banner slider (prev/next buttons and dots), and the arrow buttons
+of the service row.
+The Montserrat font is loaded with a <link> tag from Google Fonts in the <head>
+(it is not a self-written CSS file and not a CSS framework).
 
-5. PENJELASAN CLASS TAILWIND YANG DIPAKAI
+5. EXPLANATION OF TAILWIND CLASSES USED
 
 a) sticky top-0 z-40
-   Membuat elemen menempel di bagian atas layar saat halaman digulir (sticky, top-0),
-   dan z-40 menaikkan lapisannya agar tetap di atas konten lain.
-   Dipakai di: <header>, supaya menu tetap terlihat saat scroll.
+   Makes the element stick to the top of the screen while the page scrolls
+   (sticky, top-0), and z-40 raises its layer so it stays above other content.
+   Used in: <header>, so the menu stays visible when scrolling.
 
 b) bg-[#2a59a8]
-   Memberi warna latar dengan nilai warna kustom (arbitrary value) agar mirip biru
-   header Bluebird, karena palet bawaan Tailwind tidak persis sama.
-   Dipakai di: <header>, menu HP, dan <footer>.
+   Sets the background color with a custom value (arbitrary value) to match the
+   blue of the Bluebird header, because Tailwind's default palette is not an
+   exact match.
+   Used in: <header>, the mobile menu, and <footer>.
 
 c) flex items-center justify-between
-   flex membuat tata letak fleksibel dalam satu baris, items-center meratakan item di
-   tengah secara vertikal, justify-between menaruh item di kiri dan kanan dengan jarak
-   di antaranya.
-   Dipakai di: baris header (logo di kiri, menu di kanan).
+   flex creates a flexible layout in one row, items-center vertically centers the
+   items, and justify-between places items on the left and right with space
+   between them.
+   Used in: the header row (logo on the left, menu on the right).
 
 d) rounded-full
-   Membuat sudut elemen membulat penuh (bentuk pil atau lingkaran).
-   Dipakai di: item menu "Home" (pil biru), tombol panah slider, titik slider, dan
-   tombol "Jelajahi Sekarang".
+   Makes the corners of an element fully rounded (pill or circle shape).
+   Used in: the "Home" menu item (blue pill), the slider arrow buttons, the slider
+   dots, and the "Jelajahi Sekarang" button.
 
 e) object-cover
-   Membuat gambar mengisi kotaknya dengan rasio tetap, bagian yang berlebih dipotong,
-   sehingga gambar tidak gepeng.
-   Dipakai di: gambar banner slider, gambar promo, dan gambar app.jpg.
+   Makes an image fill its box while keeping its aspect ratio; the extra part is
+   cropped, so the image is not stretched.
+   Used in: the banner slider images, the promo images, and the app.jpg image.
 
 f) focus-visible:ring-2
-   Menampilkan cincin (outline) setebal 2 unit saat elemen difokus lewat keyboard
-   (tombol Tab), sehingga fokus keyboard terlihat jelas (aksesibilitas).
-   Dipakai di: semua link dan tombol (menu, tombol slider, kartu layanan, footer).
+   Shows a ring (outline) 2 units thick when an element is focused with the
+   keyboard (Tab key), so keyboard focus is clearly visible (accessibility).
+   Used in: all links and buttons (menu, slider buttons, service cards, footer).
 
 g) hover:bg-white/10
-   Saat kursor berada di atas elemen, latarnya menjadi putih dengan opasitas 10%,
-   memberi efek sorotan halus.
-   Dipakai di: item menu navigasi di header.
+   When the cursor is over the element, its background becomes white with 10%
+   opacity, giving a subtle highlight effect.
+   Used in: the navigation menu items in the header.
 
 h) sr-only
-   Menyembunyikan elemen secara visual tetapi tetap terbaca oleh screen reader.
-   Dipakai di: h1 judul halaman (di atas banner), teks "Buka menu", dan link
-   "Lewati ke konten utama".
+   Hides an element visually while keeping it readable by screen readers.
+   Used in: the h1 page title (above the banner), the "Buka menu" text, and the
+   "Lewati ke konten utama" (skip to main content) link.
 
-6. PREFIX RESPONSIF YANG DIPAKAI
+6. RESPONSIVE PREFIXES USED
 
-lg: (layar lebar, mulai 1024 px)
-   Class dengan prefix lg: hanya berlaku di layar 1024 px ke atas.
-   Contoh pada navigasi: <nav> memakai "hidden ... lg:block lg:static", dan tombol
-   hamburger memakai "lg:hidden".
-   - Di HP (di bawah 1024 px): menu disembunyikan dan dibuka lewat tombol hamburger,
-     tampil sebagai daftar vertikal (flex-col).
-   - Di desktop (1024 px ke atas): tombol hamburger hilang dan menu tampil
-     horizontal di header (lg:flex-row).
-   Contoh lain: "lg:grid-cols-2" pada section Berita & Blog, yaitu satu kolom di HP
-   dan dua kolom berdampingan di desktop. Titik slider juga berpindah dari bawah
-   (horizontal) ke sisi kanan (vertikal) dengan lg:flex-col.
+lg: (large screens, from 1024 px)
+   Classes with the lg: prefix only apply on screens 1024 px and wider.
+   Example in the navigation: <nav> uses "hidden ... lg:block lg:static", and the
+   hamburger button uses "lg:hidden".
+   - On phones (below 1024 px): the menu is hidden and opened with the hamburger
+     button, shown as a vertical list (flex-col).
+   - On desktop (1024 px and up): the hamburger button disappears and the menu is
+     shown horizontally in the header (lg:flex-row).
+   Another example: "lg:grid-cols-2" on the News & Blog section, which is one
+   column on phones and two columns side by side on desktop. The slider dots also
+   move from the bottom (horizontal) to the right side (vertical) with lg:flex-col.
 
-md: (mulai 768 px)
-   Contoh: "md:grid-cols-3" pada kartu Promo (1 kolom di HP, 3 kolom di layar sedang
-   ke atas) dan "md:h-80" pada gambar app.jpg.
+md: (medium screens, from 768 px)
+   Example: "md:grid-cols-3" on the Promo cards (1 column on phones, 3 columns on
+   medium screens and up) and "md:h-80" on the app.jpg image.
 
-7. CATATAN GAMBAR DAN FILE
-- Logo Bluebird Group (logo-bluebird-group.svg): diambil dari situs Bluebird
-  (diizinkan untuk latihan kelas).
-- banner-1.jpg, banner-2.jpg, dan app.jpg: diambil dari situs Bluebird untuk
-  keperluan latihan kelas ini.
-- Ikon layanan (produk-*.svg), banner-3.svg, dan promo-1/2/3.svg: dibuat sendiri
-  (SVG original).
-- Logo MyBluebird di section aplikasi: berupa teks yang di-style dengan Tailwind,
-  bukan file gambar.
-- Favicon (images/favicon.svg): dibuat dari logo Bluebird Group yang dipotong.
-  [HAPUS baris ini jika kamu tidak memakai favicon]
+7. NOTES ON IMAGES AND FILES
+- Bluebird Group logo (logo-bluebird-group.svg): taken from the Bluebird website
+  (allowed for this class exercise).
+- banner-1.jpg, banner-2.jpg, and app.jpg: taken from the Bluebird website for
+  the purpose of this class exercise.
+- Service icons (produk-*.svg), banner-3.svg, and promo-1/2/3.svg: made by myself
+  (original SVG).
+- The MyBluebird logo in the app section: plain text styled with Tailwind, not an
+  image file.
+- Favicon (images/favicon.svg): made from the Bluebird Group logo, cropped.
+  [DELETE this line if you do not use a favicon]
 
-8. CATATAN PENGUJIAN
-Diuji di Chrome pada https://rotua.my.id/ dengan DevTools mode Responsive, lebar
-375 px (HP) dan 1280 px (desktop). Screenshot disertakan di ZIP
-(screenshot-hp.png dan screenshot-desktop.png).
+8. TEST NOTES
+Tested in Chrome on https://rotua.my.id/ using DevTools Responsive mode, at
+375 px (phone) and 1280 px (desktop) widths. Screenshots are included in the ZIP
+(screenshot-hp.png and screenshot-desktop.png).
 
-375 px: tampilan satu kolom; menu hamburger muncul; slider banner dan ikon layanan
-tampil; gambar tampil. [PASTIKAN sudah dicek: tidak ada scroll horizontal, menu
-membuka dan menutup, panah dan titik slider berfungsi, fokus keyboard terlihat
-saat menekan Tab. Hapus yang belum kamu cek.]
+375 px: single-column layout; hamburger menu appears; banner slider and service
+icons are displayed; images load. [MAKE SURE you have checked: no horizontal
+scroll, menu opens and closes, slider arrows and dots work, keyboard focus is
+visible when pressing Tab. Delete whatever you have not checked.]
 
-1280 px: menu tampil horizontal di header; titik slider vertikal di sisi kanan;
-baris layanan memiliki panah geser; semua gambar tampil. [PASTIKAN sudah dicek:
-Berita & Blog dua kolom dan kartu Promo tiga kolom saat halaman digulir.]
+1280 px: menu is shown horizontally in the header; slider dots are vertical on the
+right side; the service row has scroll arrows; all images load. [MAKE SURE you
+have checked: News & Blog in two columns and Promo cards in three columns when
+scrolling down.]
