@@ -12,10 +12,89 @@
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded focus-visible:ring-2 focus-visible:ring-[#0a4da2]">Lewati ke konten utama</a>
 
   <!-- HEADER -->
-  <header class="sticky top-0 z-40 bg-white shadow-sm">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 lg:px-8">
-      <a href="#home" class="rounded focus-visible:ring-2 focus-visible:ring-[#0a4da2]">
-        <img src="images/logo-bluebird-group.svg" alt="Logo Bluebird Group" class="h-9 w-auto md:h-11">
-      </a>
+  <header class="sticky top-0 z-40 bg-[#2a59a8] shadow-md">
+  <div class="mx-auto flex h-16 max-w-[1400px] items-center justify-between px-4 md:h-20 lg:px-8">
+    <a href="#home" class="rounded focus-visible:ring-2 focus-visible:ring-white">
+      <img src="logo-bluebird-group.svg" alt="Logo Bluebird Group" class="h-9 w-auto brightness-0 invert md:h-11">
+    </a>
 
-      
+    <button id="menu-btn" type="button" aria-controls="menu" aria-expanded="false"
+      class="rounded p-2 text-white hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white lg:hidden">
+      <span class="sr-only">Buka menu</span>
+      <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+
+    <nav id="menu" aria-label="Navigasi utama"
+      class="absolute left-0 top-full hidden w-full border-t border-white/20 bg-[#2a59a8] px-4 py-3 shadow-md lg:static lg:block lg:w-auto lg:border-0 lg:p-0 lg:shadow-none">
+      <ul class="flex flex-col text-base font-semibold text-white lg:flex-row lg:items-center lg:gap-2">
+        <li><a href="#home" class="block rounded-full bg-[#0b6fc0] px-5 py-2.5 focus-visible:ring-2 focus-visible:ring-white">Home</a></li>
+        <li><a href="#products" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Products</a></li>
+        <li><a href="#promo" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Promo</a></li>
+        <li><a href="#news" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">News</a></li>
+        <li><a href="#explore" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Explore</a></li>
+        <li><a href="#contact" class="block rounded-full px-5 py-2.5 hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-white">Contact Us</a></li>
+        <li class="px-5 py-2.5 text-sm"><a href="?lang=en" class="hover:underline focus-visible:ring-2 focus-visible:ring-white">EN</a> <span aria-hidden="true">|</span> <a href="?lang=id" class="text-sky-200 hover:underline focus-visible:ring-2 focus-visible:ring-white">ID</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+  <main id="main">
+
+    <!-- ================= HERO: BANNER SLIDER ================= -->
+    <section id="home" aria-roledescription="carousel" aria-label="Banner utama" class="relative bg-slate-100">
+      <h1 class="sr-only">Bluebird Group - Solusi Semua Perjalanan</h1>
+
+      <div class="overflow-hidden">
+        <div id="slides" class="flex transition-transform duration-500 ease-out">
+         <img src="images/banner-1.jpg" alt="Banner layanan taksi Bluebird" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[16/6]">
+          <img src="images/banner-2.jpg" alt="Banner promo taksi Bluebird" class="aspect-[16/9] w-full shrink-0 object-cover md:aspect-[16/6]">
+        </div>
+      </div>
+
+      <button id="prev" type="button" aria-label="Banner sebelumnya"
+        class="absolute left-2 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/85 text-[#0f5aa6] shadow hover:bg-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:left-5 md:h-12 md:w-12">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+      </button>
+      <button id="next" type="button" aria-label="Banner berikutnya"
+        class="absolute right-2 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white/85 text-[#0f5aa6] shadow hover:bg-white focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:right-5 md:h-12 md:w-12">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      </button>
+
+      <div id="dots" class="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2">
+        <button type="button" aria-label="Banner 1" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white"></button>
+        <button type="button" aria-label="Banner 2" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white"></button>
+        <button type="button" aria-label="Banner 3" class="h-2.5 w-2.5 rounded-full bg-white/60 focus-visible:ring-2 focus-visible:ring-white"></button>
+      </div>
+    </section>
+<!-- ================= LAYANAN: BARIS IKON ================= -->
+    <section id="products" aria-labelledby="products-title" class="bg-white py-6 md:py-8">
+      <h2 id="products-title" class="sr-only">Layanan Kami</h2>
+      <div class="relative mx-auto max-w-[1280px] px-4 lg:px-14">
+
+        <button id="svc-prev" type="button" aria-label="Geser layanan ke kiri"
+          class="absolute left-2 top-1/2 hidden h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white text-[#0f5aa6] shadow-sm hover:bg-slate-50 focus-visible:ring-2 focus-visible:ring-[#0f5aa6] lg:flex">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+
+        <ul id="svc-row" class="flex snap-x gap-1 overflow-x-auto scroll-smooth pb-1 [scrollbar-width:none] md:gap-3 [&::-webkit-scrollbar]:hidden">
+          <!-- 📷 GAMBAR #5-16: ikon layanan -->
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-taxi.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Taxi Service</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-carrental.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Car Rental</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-airport.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Airport Transfer</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-shuttle.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Shuttle Service</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-bus.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Charter Bus</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-logistic.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Logistic</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-advertising.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Advertising Solution</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-kirim.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Bluebird Kirim</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-corporate.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Corporate Solution</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-hotel.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Hotel &amp; Resort</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-caready.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Caready</a></li>
+          <li class="shrink-0 snap-start"><a href="#" class="flex w-24 flex-col items-center gap-2 rounded-lg p-2 text-center text-xs font-semibold capitalize text-[#333] hover:bg-slate-50 hover:text-[#0f5aa6] focus-visible:ring-2 focus-visible:ring-[#0f5aa6] md:w-28 md:text-sm"><img src="images/produk-supporting.png" alt="" class="h-14 w-14 object-contain md:h-16 md:w-16">Supporting Service</a></li>
+        </ul>
+
+        <button id="svc-next" type="button" aria-label="Geser layanan ke kanan"
+          class="absolute right-2 top-1/2 hidden h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-slate-200 bg-white text-[#0f5aa6] shadow-sm hover:bg-slate-50 focus-visible:ring-2 focus-visible:ring-[#0f5aa6] lg:flex">
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
