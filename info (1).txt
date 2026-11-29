@@ -1,0 +1,112 @@
+ASSIGNMENT 16 - RECREATE APPROVED FINAL PROJECT WEBSITE USING TAILWIND CSS
+
+1. IDENTITAS
+Nama            : Ida Rotua Br Manullang
+Student ID/NIM  : 2581012
+
+2. LINK
+Domain          : https://rotua.my.id/
+GitHub repo     : https://github.com/IdaRotua/rotua.my.id
+
+3. WEBSITE FINAL PROJECT YANG DISETUJUI
+Nama            : Bluebird Group
+URL             : https://www.bluebirdgroup.com/
+
+4. RINGKASAN HALAMAN
+Halaman utama dibuat di index.html (root repository) memakai HTML dan Tailwind CSS
+(Play CDN). Struktur halaman: header dengan logo dan navigasi, hero berupa banner
+slider (3 slide), baris ikon layanan yang bisa digeser, section MyBluebird, Promo,
+Berita & Blog, Jelajahi (Goldenbird dan Bigbird), dan footer.
+
+Semua styling memakai class utility Tailwind. Tidak ada file CSS terpisah dan tidak
+ada blok <style>. Ada satu blok <script> (JavaScript) untuk: membuka/menutup menu HP,
+slider banner (tombol prev/next dan titik), dan tombol panah baris layanan.
+Font Montserrat dimuat lewat tag <link> Google Fonts di <head> (bukan file CSS
+buatan sendiri, bukan framework CSS).
+
+5. PENJELASAN CLASS TAILWIND YANG DIPAKAI
+
+a) sticky top-0 z-40
+   Membuat elemen menempel di bagian atas layar saat halaman digulir (sticky, top-0),
+   dan z-40 menaikkan lapisannya agar tetap di atas konten lain.
+   Dipakai di: <header>, supaya menu tetap terlihat saat scroll.
+
+b) bg-[#2a59a8]
+   Memberi warna latar dengan nilai warna kustom (arbitrary value) agar mirip biru
+   header Bluebird, karena palet bawaan Tailwind tidak persis sama.
+   Dipakai di: <header>, menu HP, dan <footer>.
+
+c) flex items-center justify-between
+   flex membuat tata letak fleksibel dalam satu baris, items-center meratakan item di
+   tengah secara vertikal, justify-between menaruh item di kiri dan kanan dengan jarak
+   di antaranya.
+   Dipakai di: baris header (logo di kiri, menu di kanan).
+
+d) rounded-full
+   Membuat sudut elemen membulat penuh (bentuk pil atau lingkaran).
+   Dipakai di: item menu "Home" (pil biru), tombol panah slider, titik slider, dan
+   tombol "Jelajahi Sekarang".
+
+e) object-cover
+   Membuat gambar mengisi kotaknya dengan rasio tetap, bagian yang berlebih dipotong,
+   sehingga gambar tidak gepeng.
+   Dipakai di: gambar banner slider, gambar promo, dan gambar app.jpg.
+
+f) focus-visible:ring-2
+   Menampilkan cincin (outline) setebal 2 unit saat elemen difokus lewat keyboard
+   (tombol Tab), sehingga fokus keyboard terlihat jelas (aksesibilitas).
+   Dipakai di: semua link dan tombol (menu, tombol slider, kartu layanan, footer).
+
+g) hover:bg-white/10
+   Saat kursor berada di atas elemen, latarnya menjadi putih dengan opasitas 10%,
+   memberi efek sorotan halus.
+   Dipakai di: item menu navigasi di header.
+
+h) sr-only
+   Menyembunyikan elemen secara visual tetapi tetap terbaca oleh screen reader.
+   Dipakai di: h1 judul halaman (di atas banner), teks "Buka menu", dan link
+   "Lewati ke konten utama".
+
+6. PREFIX RESPONSIF YANG DIPAKAI
+
+lg: (layar lebar, mulai 1024 px)
+   Class dengan prefix lg: hanya berlaku di layar 1024 px ke atas.
+   Contoh pada navigasi: <nav> memakai "hidden ... lg:block lg:static", dan tombol
+   hamburger memakai "lg:hidden".
+   - Di HP (di bawah 1024 px): menu disembunyikan dan dibuka lewat tombol hamburger,
+     tampil sebagai daftar vertikal (flex-col).
+   - Di desktop (1024 px ke atas): tombol hamburger hilang dan menu tampil
+     horizontal di header (lg:flex-row).
+   Contoh lain: "lg:grid-cols-2" pada section Berita & Blog, yaitu satu kolom di HP
+   dan dua kolom berdampingan di desktop. Titik slider juga berpindah dari bawah
+   (horizontal) ke sisi kanan (vertikal) dengan lg:flex-col.
+
+md: (mulai 768 px)
+   Contoh: "md:grid-cols-3" pada kartu Promo (1 kolom di HP, 3 kolom di layar sedang
+   ke atas) dan "md:h-80" pada gambar app.jpg.
+
+7. CATATAN GAMBAR DAN FILE
+- Logo Bluebird Group (logo-bluebird-group.svg): diambil dari situs Bluebird
+  (diizinkan untuk latihan kelas).
+- banner-1.jpg, banner-2.jpg, dan app.jpg: diambil dari situs Bluebird untuk
+  keperluan latihan kelas ini.
+- Ikon layanan (produk-*.svg), banner-3.svg, dan promo-1/2/3.svg: dibuat sendiri
+  (SVG original).
+- Logo MyBluebird di section aplikasi: berupa teks yang di-style dengan Tailwind,
+  bukan file gambar.
+- Favicon (images/favicon.svg): dibuat dari logo Bluebird Group yang dipotong.
+  [HAPUS baris ini jika kamu tidak memakai favicon]
+
+8. CATATAN PENGUJIAN
+Diuji di Chrome pada https://rotua.my.id/ dengan DevTools mode Responsive, lebar
+375 px (HP) dan 1280 px (desktop). Screenshot disertakan di ZIP
+(screenshot-hp.png dan screenshot-desktop.png).
+
+375 px: tampilan satu kolom; menu hamburger muncul; slider banner dan ikon layanan
+tampil; gambar tampil. [PASTIKAN sudah dicek: tidak ada scroll horizontal, menu
+membuka dan menutup, panah dan titik slider berfungsi, fokus keyboard terlihat
+saat menekan Tab. Hapus yang belum kamu cek.]
+
+1280 px: menu tampil horizontal di header; titik slider vertikal di sisi kanan;
+baris layanan memiliki panah geser; semua gambar tampil. [PASTIKAN sudah dicek:
+Berita & Blog dua kolom dan kartu Promo tiga kolom saat halaman digulir.]
